@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/reactdemo/static/js/main.5a24ba26.js",
+    "static/js/453.9de48b28.chunk.js": "/reactdemo/static/js/453.9de48b28.chunk.js",
+    "index.html": "/reactdemo/index.html",
+    "main.5a24ba26.js.map": "/reactdemo/static/js/main.5a24ba26.js.map",
+    "453.9de48b28.chunk.js.map": "/reactdemo/static/js/453.9de48b28.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.5a24ba26.js"
+  ]
+}
